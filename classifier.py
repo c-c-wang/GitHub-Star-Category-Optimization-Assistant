@@ -1,6 +1,6 @@
 import pandas as pd
 import config
-from langfuse.openai import openai
+import openai
 import threading
 import time
 from tqdm import tqdm
@@ -12,9 +12,7 @@ import sys
 # Env variables are loaded in config.py
 
 #获取env环境变量
-LANGFUSE_SECRET_KEY = os.getenv("LANGFUSE_SECRET_KEY")
-LANGFUSE_PUBLIC_KEY = os.getenv("LANGFUSE_PUBLIC_KEY")
-LANGFUSE_BASE_URL = os.getenv("LANGFUSE_BASE_URL")
+
 
 
 

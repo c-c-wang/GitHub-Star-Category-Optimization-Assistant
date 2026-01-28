@@ -40,14 +40,14 @@ cp .env.example .env
 ```ini
 # API 配置 (支持多个 Key，用逗号分隔)
 API_KEYS="sk-xxxx1,sk-xxxx2"
-API_BASE_URL="https://your-api-endpoint/v1"
+API_BASE_URL="https://your-api-endpoint/"
 
 # 模型配置
-MODEL_NAME="claude-3-5-sonnet-20240620"
+MODEL_NAME="doubao-seed-1-8-251228"
 TEMPERATURE=0.3
 
 # 线程配置 (根据您的 API限流情况调整)
-MAX_WORKERS=5
+MAX_WORKERS=20
 
 # 文件路径
 INPUT_CSV="your_starred_repos.csv"
