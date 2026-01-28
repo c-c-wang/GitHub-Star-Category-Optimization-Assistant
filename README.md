@@ -81,9 +81,9 @@ python classifier.py
 | 变量名 | 说明 | 默认值 |
 | :--- | :--- | :--- |
 | `API_KEYS` | API 密钥列表，逗号分隔 | (必须) |
-| `API_BASE_URL` | LLM API 基础地址 | `http://101.132.188.184:3000/v1` |
-| `MODEL_NAME` | 使用的模型名称 | `claude-haiku-4-5-20251001` |
-| `MAX_WORKERS` | 并发线程数 | `2` |
+| `API_BASE_URL` | LLM API 基础地址 | `https://ark.cn-beijing.volces.com/api/v3` |
+| `MODEL_NAME` | 使用的模型名称 | `doubao-seed-1-8-251228` |
+| `MAX_WORKERS` | 并发线程数 | `20` |
 | `DEBUG_MODE` | 调试模式 (True/False)，仅处理前几条数据 | `False` |
 | `DEBUG_LIMIT` | 调试模式下的处理条数 | `2` |
 
